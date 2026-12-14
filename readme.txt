@@ -1,1 +1,3 @@
 Este es la inicialización del repositorio.
+
+Cambio en el diseño de portada.
